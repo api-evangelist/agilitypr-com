@@ -1,4 +1,4 @@
-# Agilitypr
+# Agility PR Solutions
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agilitypr is a company surfaced via the API Evangelist harvest backlog (source: tag-qc-web) and added to the network as a stub for full-pipeline profiling.
-- https://agilitypr.com
+Agility PR Solutions is a public relations and communications software platform, a subsidiary of Innodata Inc., that gives PR and comms teams media monitoring, media intelligence, journalist database and outreach, and AI-assisted analysis of coverage. Its developer portal documents the Media Intelligence API for searching and retrieving media coverage, saved topics, saved coverage, social sources and geography reference data using API-key authentication, plus an MCP server for conversational coverage search and a Slack integration.
+
+**Areas:** Company · Public Relations · Media Monitoring · Media Intelligence · Communications · MCP · Journalists
+
+## Agility PR Solutions on APIs.io
+
+Everything profiled for Agility PR Solutions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agilitypr-com/](https://apis.io/providers/agilitypr-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Media Intelligence API](https://apis.io/apis/agilitypr-com/media-intelligence-api/) — The Media Intelligence API gives programmatic access to Agility PR Solutions' media coverage data and the saved searches and collections configured on an…
+- [Media Intelligence MCP Server](https://apis.io/apis/agilitypr-com/media-intelligence-mcp-server/) — The Media Intelligence MCP server lets AI assistants and other MCP clients search Agility PR Solutions media coverage in a conversation, exposing the same…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostApiV1SearchRequest](https://apis.io/schemas/agilitypr-com/agilitypr-com-post-api-v1-search-request/)
+- [PostApiV1SearchResponse](https://apis.io/schemas/agilitypr-com/agilitypr-com-post-api-v1-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agilitypr Com Context](https://apis.io/jsonld/agilitypr-com/agilitypr-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Agility PR Solutions Openapi Generated Overlay](https://apis.io/overlays/agilitypr-com/agilitypr-com-openapi-generated-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agility PR Solutions API Rules](https://apis.io/rules/agilitypr-com/agilitypr-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agility PR Solutions Authentication](https://apis.io/security/agilitypr-com/agilitypr-com-authentication/)
+- [Agility PR Solutions Domain Security](https://apis.io/security/agilitypr-com/agilitypr-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Agility PR Solutions Plans Pricing](https://apis.io/plans/agilitypr-com/agilitypr-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Agility PR Solutions Rate Limits](https://apis.io/rate-limits/agilitypr-com/agilitypr-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.agilitypr.com/)
+- [Documentation](https://developer.agilitypr.com/media-intelligence-api/overview)
+- [Getting started](https://developer.agilitypr.com/media-intelligence-api/quick-start)
+- [API reference](https://developer.agilitypr.com/miapi-spec/media-intelligence-api)
+- [Pricing](https://www.agilitypr.com/plans/)
+- [Support](https://help.agilitypr.com/en/)
+- [Blog](https://www.agilitypr.com/blog/)
+- [Terms of service](https://www.agilitypr.com/terms-of-use/)
+- [Privacy policy](https://www.agilitypr.com/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.42.1 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 36.2 |
+
+**Agent readiness 40.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 27.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agilitypr-com/](https://apis.io/providers/agilitypr-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Agility PR Solutions: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/agilitypr-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
